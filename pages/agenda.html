@@ -1,19 +1,588 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Agenda dan kalender kegiatan PPSPI."><title>Agenda PPSPI | Kalender Kegiatan</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cinzel:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/style.css"><style>
-.subpage-hero{padding:78px 0 66px;background:linear-gradient(135deg,#030a1c,#0a2463);color:#fff}.subpage-hero h1{font-size:clamp(2.25rem,5vw,3.8rem);line-height:1.12;letter-spacing:-.04em;margin:18px 0 16px}.subpage-hero p{max-width:800px;color:#d3dced;line-height:1.85;margin:0}.subpage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.subpage-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}.subpage-card h2,.subpage-card h3{color:var(--navy);margin:10px 0}.subpage-card p,.subpage-card li{color:var(--muted);line-height:1.8}.subpage-card ul{padding-left:20px}.subpage-kicker{color:#a87913;font-weight:800;font-size:.75rem;letter-spacing:.12em}.subpage-note{margin-top:26px;padding:18px 20px;border-left:4px solid var(--gold);background:#fff8e7;border-radius:0 12px 12px 0;color:#6c5a32;font-size:.84rem;line-height:1.7}.page-nav .nav-links a.active{color:#a16c00}
-@media(max-width:760px){.subpage-hero{padding:60px 0 52px}.subpage-grid{grid-template-columns:1fr}.subpage-card{padding:22px}}
-</style></head><body><div class="topbar"><div class="container"><span>Dewan Pimpinan Nasional • Indonesia</span><span>dpnppspi.my.id</span></div></div>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="../index.html" aria-label="PPSPI Home"><span class="brand-mark">P</span><span><strong>PPSPI</strong><small>Persatuan Penggiat Seni Budaya &amp; Pariwisata Indonesia</small></span></a>
-<nav class="nav-links" id="navLinks">
-<a href="../index.html">Beranda</a>
-<a href="profil.html" >Profil</a>
-<a href="program.html" >Program</a>
-<a href="alurkerja.html" >Alur Kerja</a>
-<a href="roadmap.html" >Roadmap</a>
-<a href="agenda.html" class="active">Agenda</a>
-<a href="galeri.html" >Galeri</a>
-<a href="pimpinan.html" >Pimpinan</a>
-<a href="kontak.html">Kontak</a></nav>
-<div class="nav-actions"><a class="join-btn" href="../index.html#join">Bergabung</a><button class="menu-btn" id="menuToggle" aria-label="Buka menu">☰</button></div>
-</div></header><main><section class="subpage-hero"><div class="container"><span class="eyebrow">Dewan Pimpinan Nasional PPSPI</span><h1>Agenda & Event PPSPI</h1><p>Temukan informasi kegiatan, festival, seminar, pelatihan, dan agenda organisasi.</p></div></section><section class="section"><div class="container"><div class="section-head"><span class="eyebrow">Kalender Kegiatan</span><h2>Agenda & Event PPSPI</h2><p>Informasi kegiatan, festival, seminar, pelatihan, dan agenda organisasi PPSPI.</p></div><div class="subpage-card"><span class="subpage-kicker">KALENDER KEGIATAN</span><h2>Agenda PPSPI 2027</h2><p>Kalender kegiatan yang diterbitkan akan dikelola melalui sumber data agenda organisasi. Untuk sementara, kalender interaktif tetap tersedia pada halaman utama website.</p><a class="btn btn-gold" href="agenda.html">Lihat Kalender Kegiatan →</a></div><div class="subpage-note">Pengelolaan dan pembaruan agenda dapat dilakukan melalui Google Sheets yang terhubung dengan kalender website.</div></div></section></main><footer class="footer"><div class="container"><div class="footer-grid"><div><h3>PPSPI</h3><p><b>Persatuan Penggiat Seni Budaya dan Pariwisata Indonesia</b><br>Bersatu, Berkarya, Melestarikan Budaya, dan Memajukan Pariwisata Indonesia.</p></div><div><h4>Tautan Cepat</h4><ul><li><a href="../index.html">Beranda</a></li><li><a href="profil.html">Profil</a></li><li><a href="program.html">Program</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="pimpinan.html">Pimpinan</a></li></ul></div><div><h4>Sekretariat DPN</h4><ul><li>Jl. Tebet Barat 10A RT 007/005, Tebet, Jakarta Selatan</li><li><a href="mailto:sekretariat@ppspi.or.id">sekretariat@ppspi.or.id</a></li></ul></div></div><div class="footer-bottom">© 2026 Dewan Pimpinan Nasional – Persatuan Penggiat Seni Budaya dan Pariwisata Indonesia (PPSPI). All Rights Reserved.</div></div></footer>
-<script>const menuButton=document.getElementById('menuToggle');const nav=document.getElementById('navLinks');menuButton.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>nav.classList.remove('open')));</script></body></html>
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Agenda dan kalender kegiatan PPSPI.">
+<title>Agenda PPSPI | Kalender Kegiatan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cinzel:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+.subpage-hero{
+  padding:78px 0 66px;
+  background:linear-gradient(135deg,#030a1c,#0a2463);
+  color:#fff;
+}
+.subpage-hero h1{
+  font-size:clamp(2.25rem,5vw,3.8rem);
+  line-height:1.12;
+  letter-spacing:-.04em;
+  margin:18px 0 16px;
+}
+.subpage-hero p{
+  max-width:800px;
+  color:#d3dced;
+  line-height:1.85;
+  margin:0;
+}
+.agenda-calendar-section{
+  background:var(--paper);
+}
+.agenda-calendar-card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:30px;
+  box-shadow:var(--shadow);
+}
+.agenda-calendar-card h2{
+  color:var(--navy);
+  font-size:1.55rem;
+  margin:10px 0;
+}
+.agenda-calendar-card>p{
+  color:var(--muted);
+  line-height:1.8;
+}
+.agenda-kicker{
+  color:#a87913;
+  font-weight:800;
+  font-size:.75rem;
+  letter-spacing:.12em;
+}
+.agenda-calendar-card .calendar-filters{
+  max-width:650px;
+}
+.agenda-calendar-card .calendar-live-list{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.agenda-calendar-card .calendar-live-card{
+  padding:20px;
+  border-radius:16px;
+}
+.agenda-calendar-card .calendar-live-card b{
+  font-size:.95rem;
+  line-height:1.5;
+}
+.agenda-calendar-card .calendar-live-card small{
+  line-height:1.7;
+}
+.agenda-calendar-card .calendar-live-card p{
+  font-size:.82rem;
+  line-height:1.7;
+}
+@media(max-width:760px){
+  .subpage-hero{padding:60px 0 52px}
+  .agenda-calendar-card{padding:22px}
+  .agenda-calendar-card .calendar-live-list{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Dewan Pimpinan Nasional • Indonesia</span>
+    <span>dpnppspi.my.id</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+
+    <a class="brand" href="../index.html" aria-label="PPSPI Home">
+      <span class="brand-mark">P</span>
+      <span>
+        <strong>PPSPI</strong>
+        <small>Persatuan Penggiat Seni Budaya &amp; Pariwisata Indonesia</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html">Beranda</a>
+      <a href="profil.html">Profil</a>
+      <a href="program.html">Program</a>
+      <a href="alurkerja.html">Alur Kerja</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="agenda.html" class="active">Agenda</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="pimpinan.html">Pimpinan</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="join-btn" href="../index.html#join">Bergabung</a>
+      <button class="menu-btn" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+
+  </div>
+</header>
+
+<main>
+
+  <section class="subpage-hero">
+    <div class="container">
+      <span class="eyebrow">Dewan Pimpinan Nasional PPSPI</span>
+      <h1>Agenda &amp; Event PPSPI</h1>
+      <p>
+        Temukan informasi kegiatan, festival, seminar, pelatihan,
+        dan agenda organisasi PPSPI di seluruh Indonesia.
+      </p>
+    </div>
+  </section>
+
+  <section class="section agenda-calendar-section">
+    <div class="container">
+
+      <div class="section-head">
+        <span class="eyebrow">Kalender Kegiatan</span>
+        <h2>Agenda Kegiatan PPSPI 2027</h2>
+        <p>
+          Informasi kegiatan resmi PPSPI yang diterbitkan oleh
+          Dewan Pimpinan Nasional.
+        </p>
+      </div>
+
+      <div class="agenda-calendar-card">
+
+        <span class="agenda-kicker">KALENDER KEGIATAN NASIONAL</span>
+
+        <h2>Jadwal Kegiatan PPSPI</h2>
+
+        <p>
+          Pilih kategori atau bulan untuk menemukan kegiatan yang
+          ingin Anda ikuti. Klik detail kegiatan untuk melihat
+          informasi lengkap dan pendaftaran.
+        </p>
+
+        <div class="calendar-filters">
+
+          <label for="ppsEventCategory">Kategori kegiatan</label>
+          <select id="ppsEventCategory">
+            <option value="">Semua kategori</option>
+          </select>
+
+          <label for="ppsEventMonth">Bulan kegiatan</label>
+          <select id="ppsEventMonth">
+            <option value="">Semua bulan</option>
+          </select>
+
+        </div>
+
+        <div
+          id="ppsCalendarCount"
+          class="calendar-result-count"
+          aria-live="polite"
+        >
+          Memuat agenda...
+        </div>
+
+        <div
+          id="ppsCalendarEvents"
+          class="calendar-live-list"
+          aria-live="polite"
+        >
+          <p class="calendar-live-empty">
+            Memuat kalender kegiatan PPSPI...
+          </p>
+        </div>
+
+      </div>
+
+      <div class="subpage-note">
+        Pengelolaan dan pembaruan agenda dilakukan melalui
+        Google Sheets yang terhubung dengan sistem kalender PPSPI.
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<div
+  class="event-modal"
+  id="ppsEventModal"
+  aria-hidden="true"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="ppsEventModalTitle"
+>
+  <div class="event-modal-backdrop" data-close-event-modal></div>
+
+  <div class="event-modal-panel" role="document">
+
+    <button
+      type="button"
+      class="event-modal-close"
+      aria-label="Tutup detail kegiatan"
+      data-close-event-modal
+    >&times;</button>
+
+    <span class="eyebrow">Detail Kegiatan PPSPI</span>
+
+    <h3 id="ppsEventModalTitle"></h3>
+
+    <div id="ppsEventModalMeta" class="event-modal-meta"></div>
+
+    <p id="ppsEventModalDesc"></p>
+
+    <div id="ppsEventModalExtra" class="event-modal-extra"></div>
+
+    <a
+      id="ppsEventModalRegister"
+      class="btn btn-gold"
+      href="#"
+      target="_blank"
+      rel="noopener"
+      hidden
+    >Daftar kegiatan</a>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>PPSPI</h3>
+        <p>
+          <b>Persatuan Penggiat Seni Budaya dan Pariwisata Indonesia</b>
+          <br>
+          Bersatu, Berkarya, Melestarikan Budaya,
+          dan Memajukan Pariwisata Indonesia.
+        </p>
+      </div>
+
+      <div>
+        <h4>Tautan Cepat</h4>
+        <ul>
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="agenda.html">Agenda</a></li>
+          <li><a href="pimpinan.html">Pimpinan</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Sekretariat DPN</h4>
+        <ul>
+          <li>Jl. Tebet Barat 10A RT 007/005, Tebet, Jakarta Selatan</li>
+          <li>
+            <a href="mailto:sekretariat@ppspi.or.id">
+              sekretariat@ppspi.or.id
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Dewan Pimpinan Nasional – Persatuan Penggiat Seni
+      Budaya dan Pariwisata Indonesia (PPSPI). All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+// MENU NAVIGASI
+const menuButton = document.getElementById('menuToggle');
+const nav = document.getElementById('navLinks');
+
+menuButton.addEventListener('click', () => {
+  nav.classList.toggle('open');
+});
+
+nav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => nav.classList.remove('open'));
+});
+
+// KALENDER PPSPI 2027
+// Menggunakan Apps Script dan Google Sheets yang sama.
+
+const PPSPI_CALENDAR_API =
+'https://script.google.com/macros/s/AKfycbyNKVqx4x29z4Z0VcJ4Sx_RNhxfBQ2iahRCUFtwlCZOLb8MMYP6wQ5bvEitE4fti0Xp/exec';
+
+function ppspiParseDate(value) {
+  const m = String(value || '').trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return m
+    ? new Date(Number(m[1]), Number(m[2])-1, Number(m[3]))
+    : null;
+}
+
+function ppspiFormatDate(value) {
+  const d = ppspiParseDate(value);
+  return d
+    ? new Intl.DateTimeFormat('id-ID', {
+        day:'numeric',
+        month:'long',
+        year:'numeric'
+      }).format(d)
+    : String(value || '');
+}
+
+let ppspiUpcomingEvents = [];
+
+function ppspiOpenEventDetail(ev) {
+  const modal = document.getElementById('ppsEventModal');
+  if (!modal) return;
+
+  document.getElementById('ppsEventModalTitle').textContent =
+    ev.Nama_Event || 'Agenda PPSPI';
+
+  const dateEnd =
+    ev.Tanggal_Selesai &&
+    ev.Tanggal_Selesai !== ev.Tanggal_Mulai
+      ? ' – ' + ppspiFormatDate(ev.Tanggal_Selesai)
+      : '';
+
+  const meta = document.getElementById('ppsEventModalMeta');
+  meta.innerHTML = '';
+
+  [
+    ['Tanggal', ppspiFormatDate(ev.Tanggal_Mulai) + dateEnd],
+    ['Waktu', ev.Waktu],
+    ['Lokasi', ev.Lokasi],
+    ['Wilayah', ev.Wilayah],
+    ['Kategori', ev.Kategori],
+    ['Kuota', ev.Kuota]
+  ].filter(item => item[1]).forEach(item => {
+    const row = document.createElement('div');
+    const strong = document.createElement('b');
+    strong.textContent = item[0] + ': ';
+    row.appendChild(strong);
+    row.appendChild(document.createTextNode(item[1]));
+    meta.appendChild(row);
+  });
+
+  document.getElementById('ppsEventModalDesc').textContent =
+    ev.Deskripsi || 'Informasi kegiatan PPSPI.';
+
+  document.getElementById('ppsEventModalExtra').textContent =
+    ev.ID_Event ? 'Kode kegiatan: ' + ev.ID_Event : '';
+
+  const register = document.getElementById('ppsEventModalRegister');
+
+  if (ev.Link_Daftar && /^https:\/\//i.test(ev.Link_Daftar)) {
+    register.href = ev.Link_Daftar;
+    register.hidden = false;
+  } else {
+    register.hidden = true;
+    register.removeAttribute('href');
+  }
+
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+
+  modal.querySelector('.event-modal-close').focus();
+}
+
+function ppspiCloseEventDetail() {
+  const modal = document.getElementById('ppsEventModal');
+  if (!modal) return;
+
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('[data-close-event-modal]').forEach(el => {
+  el.addEventListener('click', ppspiCloseEventDetail);
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') ppspiCloseEventDetail();
+});
+
+function ppspiRenderCalendar() {
+  const target = document.getElementById('ppsCalendarEvents');
+  const category = document.getElementById('ppsEventCategory');
+  const month = document.getElementById('ppsEventMonth');
+  const count = document.getElementById('ppsCalendarCount');
+
+  if (!target) return;
+
+  const cat = category ? category.value : '';
+  const mon = month ? month.value : '';
+
+  const filtered = ppspiUpcomingEvents.filter(ev =>
+    (!cat || String(ev.Kategori || '') === cat) &&
+    (!mon || String(ev.Tanggal_Mulai || '').slice(5,7) === mon)
+  );
+
+  target.innerHTML = '';
+
+  if (count) {
+    count.textContent = filtered.length + ' agenda ditemukan';
+  }
+
+  if (!filtered.length) {
+    const p = document.createElement('p');
+    p.className = 'calendar-live-empty';
+    p.textContent = 'Tidak ada agenda yang cocok dengan filter ini.';
+    target.appendChild(p);
+    return;
+  }
+
+  filtered.slice(0, 12).forEach(ev => {
+    const card = document.createElement('article');
+    card.className = 'calendar-live-card';
+
+    const title = document.createElement('b');
+    title.textContent = ev.Nama_Event || 'Agenda PPSPI';
+    card.appendChild(title);
+
+    const dateEnd =
+      ev.Tanggal_Selesai &&
+      ev.Tanggal_Selesai !== ev.Tanggal_Mulai
+        ? ' – ' + ppspiFormatDate(ev.Tanggal_Selesai)
+        : '';
+
+    const meta = document.createElement('small');
+    meta.textContent = [
+      ppspiFormatDate(ev.Tanggal_Mulai) + dateEnd,
+      ev.Waktu,
+      ev.Lokasi,
+      ev.Wilayah
+    ].filter(Boolean).join(' • ');
+
+    card.appendChild(meta);
+
+    if (ev.Deskripsi) {
+      const desc = document.createElement('p');
+      desc.textContent = ev.Deskripsi;
+      card.appendChild(desc);
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'calendar-card-actions';
+
+    const detail = document.createElement('button');
+    detail.type = 'button';
+    detail.className = 'calendar-detail-btn';
+    detail.textContent = 'Detail kegiatan';
+    detail.addEventListener('click', () => ppspiOpenEventDetail(ev));
+    actions.appendChild(detail);
+
+    if (ev.Link_Daftar && /^https:\/\//i.test(ev.Link_Daftar)) {
+      const link = document.createElement('a');
+      link.href = ev.Link_Daftar;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.className = 'btn btn-gold';
+      link.textContent = 'Daftar kegiatan';
+      actions.appendChild(link);
+    }
+
+    card.appendChild(actions);
+    target.appendChild(card);
+  });
+}
+
+function ppspiPopulateFilters(events) {
+  const category = document.getElementById('ppsEventCategory');
+  const month = document.getElementById('ppsEventMonth');
+
+  if (category) {
+    const values = [
+      ...new Set(
+        events.map(ev => String(ev.Kategori || '').trim()).filter(Boolean)
+      )
+    ].sort((a,b) => a.localeCompare(b,'id'));
+
+    values.forEach(value => {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = value;
+      category.appendChild(option);
+    });
+
+    category.addEventListener('change', ppspiRenderCalendar);
+  }
+
+  if (month) {
+    const names = [
+      'Januari','Februari','Maret','April',
+      'Mei','Juni','Juli','Agustus',
+      'September','Oktober','November','Desember'
+    ];
+
+    names.forEach((name,index) => {
+      const option = document.createElement('option');
+      option.value = String(index+1).padStart(2,'0');
+      option.textContent = name;
+      month.appendChild(option);
+    });
+
+    month.addEventListener('change', ppspiRenderCalendar);
+  }
+}
+
+function loadPPSPICalendar() {
+  const target = document.getElementById('ppsCalendarEvents');
+  if (!target || !PPSPI_CALENDAR_API) return;
+
+  const callback = 'ppsCalendarCallback';
+
+  window[callback] = function(result) {
+    delete window[callback];
+
+    const events =
+      result && result.ok && Array.isArray(result.events)
+        ? result.events
+        : [];
+
+    const today = new Date();
+    today.setHours(0,0,0,0);
+
+    ppspiUpcomingEvents = events.filter(ev => {
+      const start = ppspiParseDate(ev.Tanggal_Mulai);
+      const end = ppspiParseDate(ev.Tanggal_Selesai) || start;
+      return start && end && end >= today;
+    }).sort((a,b) =>
+      ppspiParseDate(a.Tanggal_Mulai) -
+      ppspiParseDate(b.Tanggal_Mulai)
+    );
+
+    ppspiPopulateFilters(ppspiUpcomingEvents);
+    ppspiRenderCalendar();
+  };
+
+  const script = document.createElement('script');
+
+  script.src =
+    PPSPI_CALENDAR_API +
+    (PPSPI_CALENDAR_API.includes('?') ? '&' : '?') +
+    'action=events&callback=' + callback;
+
+  script.onerror = () => {
+    delete window[callback];
+
+    target.innerHTML =
+      '<p class="calendar-live-empty">Agenda belum dapat dimuat. Silakan coba kembali nanti.</p>';
+
+    const count = document.getElementById('ppsCalendarCount');
+    if (count) count.textContent = 'Agenda belum dapat dimuat';
+  };
+
+  document.head.appendChild(script);
+}
+
+loadPPSPICalendar();
+</script>
+
+</body>
+</html>
